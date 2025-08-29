@@ -1,2 +1,2 @@
 # TecnologiasDeInternet
-Materia Tecnologías de internet
+Materia tecnologías de internet
